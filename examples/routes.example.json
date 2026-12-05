@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "threshold": 2.5,
+  "routes": [
+    {
+      "id": "storyboard",
+      "skill": "novel-storyboard",
+      "name": "小说拆分镜 / 漫剧",
+      "keywords": ["漫剧", "拆镜", "分镜", "小说", "台词表"],
+      "first_step": "只读 novel-storyboard 的 SKILL.md；照原文逐段拆镜，不改编",
+      "skip": ["fight-scene-prompts", "video-prompt-writer"],
+      "notes": "小说里的打斗戏：先拆镜，打斗那几镜需要更燃时再读 fight-scene-prompts"
+    },
+    {
+      "id": "fight",
+      "skill": "fight-scene-prompts",
+      "name": "打斗 / 燃战视频提示词",
+      "keywords": ["打斗", "斗法", "对决", "燃一点", "机甲"],
+      "first_step": "只读 fight-scene-prompts 的 SKILL.md；按 起势-压制-逆转-爆发-收招 排燃点",
+      "skip": ["video-prompt-writer", "novel-storyboard"]
+    },
+    {
+      "id": "web-search",
+      "name": "上网查资料（插件工具，不读技能）",
+      "load": ["plugin:你的搜索插件"],
+      "keywords": ["上网查", "搜一下", "查一下最新", "官网"],
+      "first_step": "直接调搜索插件的工具，不读任何技能；回答写清来源和日期"
+    },
+    {
+      "id": "context",
+      "name": "会话卡了 / 上下文满了",
+      "load": [],
+      "keywords": ["卡了", "上下文满", "转不动", "太慢了"],
+      "first_step": "先 /context 看占比，过 60% 用 /dcp；还卡就新开会话并给交接摘要"
+    }
+  ],
+  "named_only": ["secret-tool"],
+  "chat": {
+    "keywords": ["你好", "谢谢", "晚安", "哈哈", "在吗"]
+  }
+}

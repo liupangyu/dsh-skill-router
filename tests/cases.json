@@ -1,0 +1,32 @@
+{
+  "scan": [
+    {"text": "帮我把这本小说第3章拆成分镜", "expect": "novel-storyboard"},
+    {"text": "出一份台词表和配音表", "expect": "novel-storyboard"},
+    {"text": "写一段仙侠斗法的打斗提示词", "expect": "fight-scene-prompts"},
+    {"text": "来个燃战，放大招", "expect": "fight-scene-prompts"},
+    {"text": "帮我写个风景片的视频提示词", "expect": "video-prompt-writer"},
+    {"text": "反推一下这个视频的提示词", "expect": "video-prompt-writer"},
+    {"text": "C盘满了，清理一下垃圾", "expect": "disk-cleanup"},
+    {"text": "把改动提交并推送到远程仓库", "expect": "git-helper"},
+    {"text": "帮我写本周周报", "expect": "weekly-report"},
+    {"text": "用 secret-tool 重置一下", "expect": "secret-tool"},
+    {"text": "你好呀", "expect": "chat"},
+    {"text": "今天吃什么", "expect": "chat"},
+    {"text": "你是谁", "expect": "chat"}
+  ],
+  "routes": [
+    {"text": "帮我把这本小说第3章拆成分镜", "expect": "storyboard"},
+    {"text": "做一集漫剧", "expect": "storyboard"},
+    {"text": "写一段仙侠斗法的打斗提示词", "expect": "fight"},
+    {"text": "机甲对决燃一点", "expect": "fight"},
+    {"text": "帮我写个风景片的视频提示词", "expect": "video-prompt-writer"},
+    {"text": "C盘满了，清理一下垃圾", "expect": "disk-cleanup"},
+    {"text": "上网查一下最新的价格", "expect": "web-search"},
+    {"text": "怎么这么卡，转不动了", "expect": "context"},
+    {"text": "帮我写本周周报", "expect": "weekly-report"},
+    {"text": "重置一下批量删除", "expect": "chat"},
+    {"text": "你好呀", "expect": "chat"},
+    {"text": "谢谢，晚安", "expect": "chat"},
+    {"text": "今天吃什么", "expect": "chat"}
+  ]
+}
